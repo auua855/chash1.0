@@ -1,0 +1,17 @@
+{
+  "name": "Gemini Context Cache Checker",
+  "short_name": "Cache Check",
+  "description": "Google GeminiのAPIキーでコンテキストキャッシュを確認・削除するPWAツール",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#1f2937",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
